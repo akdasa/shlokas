@@ -86,7 +86,7 @@
     "eslint-plugin-vue": "^9.20.1",
     "jsdom": "^23.0.1",
     "typescript": "^5.3.3",
-    "vite": "^5.0.12",
+    "vite": "^7.3.0",
     "vue-tsc": "^1.8.27"
   },
   "description": "Shlokas"
